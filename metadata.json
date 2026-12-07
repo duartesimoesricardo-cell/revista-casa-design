@@ -1,0 +1,6 @@
+{
+  "name": "Casa & Design — Revista Digital",
+  "description": "Plataforma editorial de arquitetura, design e estilo de vida no Sul do Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
