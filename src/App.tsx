@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AboutView } from './components/AboutView';
 import { AuthModal } from './components/AuthModal';
 import { CookieBanner } from './components/CookieBanner';
@@ -195,6 +196,8 @@ export default function App() {
         onRejectNonEssential={handleRejectNonEssentialCookies}
         onConfigure={() => setLegalModalState({ open: true, tab: 'cookies' })}
       />
+
+      <Analytics />
     </div>
   );
 }
