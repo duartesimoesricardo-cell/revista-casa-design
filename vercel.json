@@ -1,0 +1,79 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/auth/callback",
+      "destination": "/api/auth/callback"
+    },
+    {
+      "source": "/auth/callback/",
+      "destination": "/api/auth/callback"
+    },
+    {
+      "source": "/edicoes",
+      "destination": "/edicoes/index.html"
+    },
+    {
+      "source": "/edicoes/edicao-03",
+      "destination": "/edicoes/edicao-03/index.html"
+    },
+    {
+      "source": "/edicoes/edicao-02",
+      "destination": "/edicoes/edicao-02/index.html"
+    },
+    {
+      "source": "/edicoes/edicao-01",
+      "destination": "/edicoes/edicao-01/index.html"
+    },
+    {
+      "source": "/edicoes/edicao-03/ler",
+      "destination": "/edicoes/edicao-03/ler/index.html"
+    },
+    {
+      "source": "/edicoes/edicao-02/ler",
+      "destination": "/edicoes/edicao-02/ler/index.html"
+    },
+    {
+      "source": "/edicoes/edicao-01/ler",
+      "destination": "/edicoes/edicao-01/ler/index.html"
+    },
+    {
+      "source": "/quem-somos",
+      "destination": "/quem-somos/index.html"
+    },
+    {
+      "source": "/((?!api/|assets/|auth/callback|robots\\.txt|sitemap\\.xml).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://www.google-analytics.com https://lh3.googleusercontent.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; worker-src 'self' blob:; child-src 'self' blob:; object-src 'none'; base-uri 'self'"
+        }
+      ]
+    }
+  ]
+}

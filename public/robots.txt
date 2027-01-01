@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Allow: /edicoes
+Allow: /quem-somos
+
+Disallow: /api/
+Disallow: /auth/
+Disallow: /edicoes/*/ler
+
+Sitemap: https://revistacasaedesign.com.br/sitemap.xml
